@@ -1,0 +1,181 @@
+.progress {
+    background-color: #c91313;
+    height: 7px;
+    animation: load 2s ease-in-out 1;
+}
+
+@keyframes load {
+    0% {
+        width: 0;
+    }
+
+    50% {
+        width: 50vw;
+    }
+
+    100% {
+        width: 100vw;
+    }
+}
+
+.top_nav {
+    /* font-style: italic; */
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* overflow: hidden; */
+    background-color: #000000;
+    font-size: 2vw;
+
+}
+
+.top_nav a {
+    /* width:10%;     */
+    color: white;
+    text-decoration: none;
+    /* font-family: monospace; */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 2vw;
+}
+
+.top_nav a:hover {
+    height: 40px;
+    border-radius: 10px;
+    background-color: #c91313;
+    color: white;
+}
+
+body {
+    /* background-color: rgb(151, 148, 148); */
+    background-image: linear-gradient(rgb(217, 217, 177), rgba(255, 0, 0, 0.441));
+    margin: 0;
+    padding: 0;
+}
+
+.imggg {
+    border: 5px solid rgb(205, 24, 24);
+    border-radius: 8px;
+    margin: 20px;
+}
+
+.lengaaa {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+
+#lol {
+    margin: 30px;
+}
+
+#lol2 {
+    margin: 40px;
+}
+
+.p {
+    font-size: x-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.head h1 {
+    color: #360505;
+    font-family: 'Cascadia Mono SemiBold', sans-serif;
+
+
+}
+
+/* The dropdown container */
+.dropdown {
+    float: left;
+    overflow: hidden;
+}
+
+/* Dropdown button */
+.dropdown .dropbtn {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: inherit;
+    /* Important for vertical align on mobile phones */
+    margin: 0;
+    /* Important for vertical align on mobile phones */
+}
+
+/* Add a red background color to navbar links on hover */
+.navbar a:hover,
+.dropdown:hover .dropbtn {
+    background-color: red;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    float: none;
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+/* Add a grey background color to dropdown links on hover */
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* button */
+.button {
+    background-color: #4CAF50;
+    /* Green */
+    border: none;
+    color: white;
+    padding: 16px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+
+.button2 {
+    background-color: white;
+    color: black;
+    border: 2px solid #02202a;
+}
+
+.button2:hover {
+    background-color: #de1c1c;
+    color: rgb(244, 242, 242);
+}
+
+.imgButton{
+    text-align:center;
+}
+
+p{
+    font-size: x-large;
+    
+}
